@@ -1,0 +1,106 @@
+
+.page {
+  padding: 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+.banner {
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 8px;
+}
+.profile-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: 20px auto;
+  text-align: center;
+}
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+ul {
+  text-align: left;
+  display: inline-block;
+}
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+  }
+  nav {
+    margin-top: 10px;
+  }
+}
+/* Smooth fade-in animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.fade-in.delay-1 {
+  animation-delay: 0.3s;
+}
+
+.fade-in.delay-2 {
+  animation-delay: 0.6s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Banner hover zoom */
+.banner-wrapper {
+  overflow: hidden;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.banner {
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+}
+
+.banner:hover {
+  transform: scale(1.05);
+}
+
+/* Page title styling */
+.home-page h1 {
+  font-size: 2.5rem;
+  color: #222;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* Paragraph styling */
+.home-page p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.notfound-icon {
+  width: 100px;
+  margin-bottom: 15px;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
