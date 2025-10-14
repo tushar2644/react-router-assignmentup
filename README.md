@@ -2,7 +2,7 @@
 # Assignment 4 – Building a React Application based on React Router
 
 ## 🔗 Deployment Links
-- Netlify: https://tushar4.netlify.app/
+https://tusharrounting.netlify.app/
 
 
 
