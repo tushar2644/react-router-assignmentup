@@ -1,0 +1,55 @@
+/* Navbar */
+.navbar {
+  background: #1e293b;
+  padding: 15px 30px;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  position: relative;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+/* Hidden menu */
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #4fb6c2;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+}
+
+/* Items */
+.dropdown-item {
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown-item:hover {
+  background: #3aa5b0;
+}
+
+/* Show on hover */
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}

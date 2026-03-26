@@ -7,7 +7,7 @@ function UserInfo() {
     name: "Tushar Chaudhari",
     age: 26,
     dob: "1998-08-12",
-    email: "tush@example.com",
+    email: "tush@avino.com",
     phone: "+91 98765 43210",
     role: "Sr Software Engineer",
     location: "Pune, India",
